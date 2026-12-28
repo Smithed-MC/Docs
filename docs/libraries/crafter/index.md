@@ -68,6 +68,16 @@ Function Tag
 Documentation for the implementing crafting recipes
 ```
 
+```{grid-item-card}
+:link: unjank
+:link-type: doc
+
+Unjank
+^^^
+
+Showing your recipes in JEI with the Unjank mod
+```
+
 ::::
 
 ---
@@ -78,4 +88,5 @@ Documentation for the implementing crafting recipes
 data_types
 function_tag
 flags
+unjank
 ```
